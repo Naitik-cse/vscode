@@ -1,0 +1,7 @@
+.DS_Store
+a.out
+*.out
+*.o
+*.dSYM
+.vscode/
+
